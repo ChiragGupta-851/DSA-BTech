@@ -149,6 +149,7 @@ Feel free to leave a ⭐ if you find the repository helpful or would like to fol
 | [0410-split-array-largest-sum](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0410-split-array-largest-sum) |
 | [0542-01-matrix](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0542-01-matrix) |
 | [0695-max-area-of-island](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0695-max-area-of-island) |
+| [0721-accounts-merge](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0721-accounts-merge) |
 | [0733-flood-fill](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0733-flood-fill) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [0798-smallest-rotation-with-highest-score](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0798-smallest-rotation-with-highest-score) |
@@ -192,6 +193,7 @@ Feel free to leave a ⭐ if you find the repository helpful or would like to fol
 | [0022-generate-parentheses](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0022-generate-parentheses) |
 | [0126-word-ladder-ii](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0126-word-ladder-ii) |
 | [0127-word-ladder](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0127-word-ladder) |
+| [0721-accounts-merge](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0721-accounts-merge) |
 | [0796-rotate-string](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0796-rotate-string) |
 | [0856-score-of-parentheses](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0856-score-of-parentheses) |
 | [0990-satisfiability-of-equality-equations](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0990-satisfiability-of-equality-equations) |
@@ -248,6 +250,7 @@ Feel free to leave a ⭐ if you find the repository helpful or would like to fol
 | [0547-number-of-provinces](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0547-number-of-provinces) |
 | [0684-redundant-connection](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0684-redundant-connection) |
 | [0695-max-area-of-island](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0695-max-area-of-island) |
+| [0721-accounts-merge](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0721-accounts-merge) |
 | [0733-flood-fill](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0733-flood-fill) |
 | [0743-network-delay-time](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0743-network-delay-time) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0787-cheapest-flights-within-k-stops) |
@@ -278,6 +281,7 @@ Feel free to leave a ⭐ if you find the repository helpful or would like to fol
 | [0547-number-of-provinces](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0547-number-of-provinces) |
 | [0684-redundant-connection](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0684-redundant-connection) |
 | [0695-max-area-of-island](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0695-max-area-of-island) |
+| [0721-accounts-merge](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0721-accounts-merge) |
 | [0733-flood-fill](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0733-flood-fill) |
 | [0743-network-delay-time](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0743-network-delay-time) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0787-cheapest-flights-within-k-stops) |
@@ -306,6 +310,7 @@ Feel free to leave a ⭐ if you find the repository helpful or would like to fol
 | [0547-number-of-provinces](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0547-number-of-provinces) |
 | [0684-redundant-connection](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0684-redundant-connection) |
 | [0695-max-area-of-island](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0695-max-area-of-island) |
+| [0721-accounts-merge](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0721-accounts-merge) |
 | [0990-satisfiability-of-equality-equations](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0990-satisfiability-of-equality-equations) |
 | [1020-number-of-enclaves](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/1020-number-of-enclaves) |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/1319-number-of-operations-to-make-network-connected) |
@@ -368,6 +373,7 @@ Feel free to leave a ⭐ if you find the repository helpful or would like to fol
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0215-kth-largest-element-in-an-array) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
+| [0721-accounts-merge](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0721-accounts-merge) |
 | [1489-find-critical-and-pseudo-critical-edges-in-minimum-spanning-tree](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/1489-find-critical-and-pseudo-critical-edges-in-minimum-spanning-tree) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2465-number-of-distinct-averages](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/2465-number-of-distinct-averages) |
@@ -410,6 +416,7 @@ Feel free to leave a ⭐ if you find the repository helpful or would like to fol
 | [0126-word-ladder-ii](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0126-word-ladder-ii) |
 | [0127-word-ladder](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0127-word-ladder) |
 | [0508-most-frequent-subtree-sum](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0508-most-frequent-subtree-sum) |
+| [0721-accounts-merge](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0721-accounts-merge) |
 | [0815-bus-routes](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0815-bus-routes) |
 | [1488-avoid-flood-in-the-city](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/1488-avoid-flood-in-the-city) |
 | [1654-minimum-jumps-to-reach-home](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/1654-minimum-jumps-to-reach-home) |
