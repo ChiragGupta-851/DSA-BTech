@@ -265,6 +265,7 @@ Feel free to leave a ⭐ if you find the repository helpful or would like to fol
 | [0934-shortest-bridge](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0934-shortest-bridge) |
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0947-most-stones-removed-with-same-row-or-column) |
 | [1020-number-of-enclaves](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/1020-number-of-enclaves) |
+| [1192-critical-connections-in-a-network](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/1192-critical-connections-in-a-network) |
 | [1254-number-of-closed-islands](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/1254-number-of-closed-islands) |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/1319-number-of-operations-to-make-network-connected) |
 | [1325-delete-leaves-with-a-given-value](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/1325-delete-leaves-with-a-given-value) |
@@ -458,6 +459,7 @@ Feel free to leave a ⭐ if you find the repository helpful or would like to fol
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0947-most-stones-removed-with-same-row-or-column) |
 | [0990-satisfiability-of-equality-equations](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0990-satisfiability-of-equality-equations) |
 | [1129-shortest-path-with-alternating-colors](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/1129-shortest-path-with-alternating-colors) |
+| [1192-critical-connections-in-a-network](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/1192-critical-connections-in-a-network) |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/1319-number-of-operations-to-make-network-connected) |
 | [1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance) |
 | [1462-course-schedule-iv](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/1462-course-schedule-iv) |
@@ -597,4 +599,12 @@ Feel free to leave a ⭐ if you find the repository helpful or would like to fol
 |  |
 | ------- |
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0947-most-stones-removed-with-same-row-or-column) |
+## Biconnected Component
+|  |
+| ------- |
+| [1192-critical-connections-in-a-network](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/1192-critical-connections-in-a-network) |
+## Bridge (Graph)
+|  |
+| ------- |
+| [1192-critical-connections-in-a-network](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/1192-critical-connections-in-a-network) |
 <!---LeetCode Topics End-->
