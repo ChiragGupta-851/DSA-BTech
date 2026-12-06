@@ -259,6 +259,7 @@ Feel free to leave a ⭐ if you find the repository helpful or would like to fol
 | [0802-find-eventual-safe-states](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0802-find-eventual-safe-states) |
 | [0851-loud-and-rich](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0851-loud-and-rich) |
 | [0934-shortest-bridge](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0934-shortest-bridge) |
+| [0947-most-stones-removed-with-same-row-or-column](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0947-most-stones-removed-with-same-row-or-column) |
 | [1020-number-of-enclaves](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/1020-number-of-enclaves) |
 | [1254-number-of-closed-islands](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/1254-number-of-closed-islands) |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/1319-number-of-operations-to-make-network-connected) |
@@ -314,6 +315,7 @@ Feel free to leave a ⭐ if you find the repository helpful or would like to fol
 | [0684-redundant-connection](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0684-redundant-connection) |
 | [0695-max-area-of-island](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0695-max-area-of-island) |
 | [0721-accounts-merge](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0721-accounts-merge) |
+| [0947-most-stones-removed-with-same-row-or-column](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0947-most-stones-removed-with-same-row-or-column) |
 | [0990-satisfiability-of-equality-equations](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0990-satisfiability-of-equality-equations) |
 | [1020-number-of-enclaves](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/1020-number-of-enclaves) |
 | [1254-number-of-closed-islands](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/1254-number-of-closed-islands) |
@@ -423,6 +425,7 @@ Feel free to leave a ⭐ if you find the repository helpful or would like to fol
 | [0508-most-frequent-subtree-sum](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0508-most-frequent-subtree-sum) |
 | [0721-accounts-merge](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0721-accounts-merge) |
 | [0815-bus-routes](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0815-bus-routes) |
+| [0947-most-stones-removed-with-same-row-or-column](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0947-most-stones-removed-with-same-row-or-column) |
 | [1488-avoid-flood-in-the-city](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/1488-avoid-flood-in-the-city) |
 | [1654-minimum-jumps-to-reach-home](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/1654-minimum-jumps-to-reach-home) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/1832-check-if-the-sentence-is-pangram) |
@@ -445,6 +448,7 @@ Feel free to leave a ⭐ if you find the repository helpful or would like to fol
 | [0802-find-eventual-safe-states](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0802-find-eventual-safe-states) |
 | [0851-loud-and-rich](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0851-loud-and-rich) |
 | [0882-reachable-nodes-in-subdivided-graph](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0882-reachable-nodes-in-subdivided-graph) |
+| [0947-most-stones-removed-with-same-row-or-column](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0947-most-stones-removed-with-same-row-or-column) |
 | [0990-satisfiability-of-equality-equations](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0990-satisfiability-of-equality-equations) |
 | [1129-shortest-path-with-alternating-colors](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/1129-shortest-path-with-alternating-colors) |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/1319-number-of-operations-to-make-network-connected) |
@@ -578,4 +582,8 @@ Feel free to leave a ⭐ if you find the repository helpful or would like to fol
 |  |
 | ------- |
 | [1489-find-critical-and-pseudo-critical-edges-in-minimum-spanning-tree](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/1489-find-critical-and-pseudo-critical-edges-in-minimum-spanning-tree) |
+## Bipartite Graph
+|  |
+| ------- |
+| [0947-most-stones-removed-with-same-row-or-column](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0947-most-stones-removed-with-same-row-or-column) |
 <!---LeetCode Topics End-->
