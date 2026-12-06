@@ -179,6 +179,7 @@ Feel free to leave a ⭐ if you find the repository helpful or would like to fol
 | [2039-the-time-when-the-network-becomes-idle](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/2039-the-time-when-the-network-becomes-idle) |
 | [2040-kth-smallest-product-of-two-sorted-arrays](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/2040-kth-smallest-product-of-two-sorted-arrays) |
 | [2064-minimized-maximum-of-products-distributed-to-any-store](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/2064-minimized-maximum-of-products-distributed-to-any-store) |
+| [2127-maximum-employees-to-be-invited-to-a-meeting](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/2127-maximum-employees-to-be-invited-to-a-meeting) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2465-number-of-distinct-averages](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/2465-number-of-distinct-averages) |
 | [2517-maximum-tastiness-of-candy-basket](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/2517-maximum-tastiness-of-candy-basket) |
@@ -232,6 +233,7 @@ Feel free to leave a ⭐ if you find the repository helpful or would like to fol
 | [0787-cheapest-flights-within-k-stops](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0787-cheapest-flights-within-k-stops) |
 | [1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance) |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/1976-number-of-ways-to-arrive-at-destination) |
+| [2127-maximum-employees-to-be-invited-to-a-meeting](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/2127-maximum-employees-to-be-invited-to-a-meeting) |
 | [3693-climbing-stairs-ii](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/3693-climbing-stairs-ii) |
 ## Prefix Sum
 |  |
@@ -270,6 +272,7 @@ Feel free to leave a ⭐ if you find the repository helpful or would like to fol
 | [1559-detect-cycles-in-2d-grid](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/1559-detect-cycles-in-2d-grid) |
 | [1631-path-with-minimum-effort](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/1631-path-with-minimum-effort) |
 | [1971-find-if-path-exists-in-graph](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/1971-find-if-path-exists-in-graph) |
+| [2127-maximum-employees-to-be-invited-to-a-meeting](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/2127-maximum-employees-to-be-invited-to-a-meeting) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -464,6 +467,7 @@ Feel free to leave a ⭐ if you find the repository helpful or would like to fol
 | [1971-find-if-path-exists-in-graph](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/1971-find-if-path-exists-in-graph) |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/1976-number-of-ways-to-arrive-at-destination) |
 | [2039-the-time-when-the-network-becomes-idle](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/2039-the-time-when-the-network-becomes-idle) |
+| [2127-maximum-employees-to-be-invited-to-a-meeting](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/2127-maximum-employees-to-be-invited-to-a-meeting) |
 | [2976-minimum-cost-to-convert-string-i](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/2976-minimum-cost-to-convert-string-i) |
 ## Linked List
 |  |
@@ -508,6 +512,7 @@ Feel free to leave a ⭐ if you find the repository helpful or would like to fol
 | [0851-loud-and-rich](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0851-loud-and-rich) |
 | [1462-course-schedule-iv](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/1462-course-schedule-iv) |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/1976-number-of-ways-to-arrive-at-destination) |
+| [2127-maximum-employees-to-be-invited-to-a-meeting](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/2127-maximum-employees-to-be-invited-to-a-meeting) |
 ## Directed Acyclic Graph
 |  |
 | ------- |
@@ -518,10 +523,12 @@ Feel free to leave a ⭐ if you find the repository helpful or would like to fol
 |  |
 | ------- |
 | [0802-find-eventual-safe-states](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0802-find-eventual-safe-states) |
+| [2127-maximum-employees-to-be-invited-to-a-meeting](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/2127-maximum-employees-to-be-invited-to-a-meeting) |
 ## Tarjan's SCC Algorithm
 |  |
 | ------- |
 | [0802-find-eventual-safe-states](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0802-find-eventual-safe-states) |
+| [2127-maximum-employees-to-be-invited-to-a-meeting](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/2127-maximum-employees-to-be-invited-to-a-meeting) |
 ## Bit Manipulation
 |  |
 | ------- |
