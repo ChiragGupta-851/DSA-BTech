@@ -94,6 +94,7 @@ Feel free to leave a ⭐ if you find the repository helpful or would like to fol
 | ------- |
 | [0050-powx-n](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0050-powx-n) |
 | [0069-sqrtx](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0069-sqrtx) |
+| [0070-climbing-stairs](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0070-climbing-stairs) |
 | [0231-power-of-two](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0231-power-of-two) |
 | [0326-power-of-three](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0342-power-of-four) |
@@ -229,6 +230,7 @@ Feel free to leave a ⭐ if you find the repository helpful or would like to fol
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0022-generate-parentheses) |
+| [0070-climbing-stairs](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0070-climbing-stairs) |
 | [0410-split-array-largest-sum](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0410-split-array-largest-sum) |
 | [0542-01-matrix](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0542-01-matrix) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0787-cheapest-flights-within-k-stops) |
@@ -616,4 +618,8 @@ Feel free to leave a ⭐ if you find the repository helpful or would like to fol
 |  |
 | ------- |
 | [1568-minimum-number-of-days-to-disconnect-island](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/1568-minimum-number-of-days-to-disconnect-island) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
