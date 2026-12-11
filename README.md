@@ -144,6 +144,7 @@ Feel free to leave a ⭐ if you find the repository helpful or would like to fol
 | [0041-first-missing-positive](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0041-first-missing-positive) |
 | [0074-search-a-2d-matrix](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0074-search-a-2d-matrix) |
 | [0130-surrounded-regions](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0130-surrounded-regions) |
+| [0198-house-robber](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0198-house-robber) |
 | [0200-number-of-islands](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0200-number-of-islands) |
 | [0215-kth-largest-element-in-an-array](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0215-kth-largest-element-in-an-array) |
 | [0240-search-a-2d-matrix-ii](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0240-search-a-2d-matrix-ii) |
@@ -236,6 +237,7 @@ Feel free to leave a ⭐ if you find the repository helpful or would like to fol
 | ------- |
 | [0022-generate-parentheses](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0022-generate-parentheses) |
 | [0070-climbing-stairs](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0070-climbing-stairs) |
+| [0198-house-robber](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0198-house-robber) |
 | [0403-frog-jump](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0403-frog-jump) |
 | [0410-split-array-largest-sum](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0410-split-array-largest-sum) |
 | [0542-01-matrix](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0542-01-matrix) |
