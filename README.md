@@ -213,6 +213,7 @@ Feel free to leave a ⭐ if you find the repository helpful or would like to fol
 | [1927-sum-game](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/1927-sum-game) |
 | [2390-removing-stars-from-a-string](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/2390-removing-stars-from-a-string) |
 | [2976-minimum-cost-to-convert-string-i](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/2976-minimum-cost-to-convert-string-i) |
+| [3983-subsequence-after-one-replacement](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/3983-subsequence-after-one-replacement) |
 ## Greedy
 |  |
 | ------- |
@@ -491,6 +492,7 @@ Feel free to leave a ⭐ if you find the repository helpful or would like to fol
 | ------- |
 | [0061-rotate-list](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0061-rotate-list) |
 | [2465-number-of-distinct-averages](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/2465-number-of-distinct-averages) |
+| [3983-subsequence-after-one-replacement](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/3983-subsequence-after-one-replacement) |
 ## String Matching
 |  |
 | ------- |
