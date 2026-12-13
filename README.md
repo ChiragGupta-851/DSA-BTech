@@ -202,6 +202,7 @@ Feel free to leave a ⭐ if you find the repository helpful or would like to fol
 ## String
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0005-longest-palindromic-substring) |
 | [0022-generate-parentheses](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0022-generate-parentheses) |
 | [0091-decode-ways](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0091-decode-ways) |
 | [0126-word-ladder-ii](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0126-word-ladder-ii) |
@@ -244,6 +245,7 @@ Feel free to leave a ⭐ if you find the repository helpful or would like to fol
 ## Dynamic Programming
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0005-longest-palindromic-substring) |
 | [0022-generate-parentheses](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0022-generate-parentheses) |
 | [0070-climbing-stairs](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0070-climbing-stairs) |
 | [0091-decode-ways](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0091-decode-ways) |
@@ -513,6 +515,7 @@ Feel free to leave a ⭐ if you find the repository helpful or would like to fol
 ## Two Pointers
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0005-longest-palindromic-substring) |
 | [0061-rotate-list](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0061-rotate-list) |
 | [2465-number-of-distinct-averages](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/2465-number-of-distinct-averages) |
 | [3983-subsequence-after-one-replacement](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/3983-subsequence-after-one-replacement) |
@@ -661,4 +664,8 @@ Feel free to leave a ⭐ if you find the repository helpful or would like to fol
 | ------- |
 | [0583-delete-operation-for-two-strings](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0583-delete-operation-for-two-strings) |
 | [1143-longest-common-subsequence](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/1143-longest-common-subsequence) |
+## Manacher
+|  |
+| ------- |
+| [0005-longest-palindromic-substring](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0005-longest-palindromic-substring) |
 <!---LeetCode Topics End-->
