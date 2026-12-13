@@ -115,6 +115,7 @@ Feel free to leave a ⭐ if you find the repository helpful or would like to fol
 | [0069-sqrtx](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0069-sqrtx) |
 | [0074-search-a-2d-matrix](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0074-search-a-2d-matrix) |
 | [0240-search-a-2d-matrix-ii](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0240-search-a-2d-matrix-ii) |
+| [0300-longest-increasing-subsequence](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0300-longest-increasing-subsequence) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0410-split-array-largest-sum](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0410-split-array-largest-sum) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0744-find-smallest-letter-greater-than-target) |
@@ -149,6 +150,7 @@ Feel free to leave a ⭐ if you find the repository helpful or would like to fol
 | [0213-house-robber-ii](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0213-house-robber-ii) |
 | [0215-kth-largest-element-in-an-array](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0215-kth-largest-element-in-an-array) |
 | [0240-search-a-2d-matrix-ii](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0240-search-a-2d-matrix-ii) |
+| [0300-longest-increasing-subsequence](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0300-longest-increasing-subsequence) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0403-frog-jump](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0403-frog-jump) |
 | [0410-split-array-largest-sum](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0410-split-array-largest-sum) |
@@ -244,6 +246,7 @@ Feel free to leave a ⭐ if you find the repository helpful or would like to fol
 | [0091-decode-ways](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0091-decode-ways) |
 | [0198-house-robber](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0213-house-robber-ii) |
+| [0300-longest-increasing-subsequence](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0300-longest-increasing-subsequence) |
 | [0337-house-robber-iii](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0337-house-robber-iii) |
 | [0403-frog-jump](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0403-frog-jump) |
 | [0410-split-array-largest-sum](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0410-split-array-largest-sum) |
@@ -643,4 +646,8 @@ Feel free to leave a ⭐ if you find the repository helpful or would like to fol
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0070-climbing-stairs) |
+## Longest Increasing Subsequence
+|  |
+| ------- |
+| [0300-longest-increasing-subsequence](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0300-longest-increasing-subsequence) |
 <!---LeetCode Topics End-->
