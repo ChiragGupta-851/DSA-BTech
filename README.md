@@ -211,6 +211,7 @@ Feel free to leave a ⭐ if you find the repository helpful or would like to fol
 | [0856-score-of-parentheses](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0856-score-of-parentheses) |
 | [0990-satisfiability-of-equality-equations](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0990-satisfiability-of-equality-equations) |
 | [1021-remove-outermost-parentheses](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/1021-remove-outermost-parentheses) |
+| [1143-longest-common-subsequence](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/1143-longest-common-subsequence) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
@@ -253,6 +254,7 @@ Feel free to leave a ⭐ if you find the repository helpful or would like to fol
 | [0542-01-matrix](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0542-01-matrix) |
 | [0746-min-cost-climbing-stairs](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0746-min-cost-climbing-stairs) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0787-cheapest-flights-within-k-stops) |
+| [1143-longest-common-subsequence](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/1143-longest-common-subsequence) |
 | [1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance) |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/1976-number-of-ways-to-arrive-at-destination) |
 | [2127-maximum-employees-to-be-invited-to-a-meeting](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/2127-maximum-employees-to-be-invited-to-a-meeting) |
@@ -650,4 +652,8 @@ Feel free to leave a ⭐ if you find the repository helpful or would like to fol
 |  |
 | ------- |
 | [0300-longest-increasing-subsequence](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0300-longest-increasing-subsequence) |
+## Longest Common Subsequence
+|  |
+| ------- |
+| [1143-longest-common-subsequence](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/1143-longest-common-subsequence) |
 <!---LeetCode Topics End-->
