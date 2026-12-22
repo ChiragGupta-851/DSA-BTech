@@ -186,6 +186,7 @@ Feel free to leave a ⭐ if you find the repository helpful or would like to fol
 | [1654-minimum-jumps-to-reach-home](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/1654-minimum-jumps-to-reach-home) |
 | [1760-minimum-limit-of-balls-in-a-bag](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/1760-minimum-limit-of-balls-in-a-bag) |
 | [1870-minimum-speed-to-arrive-on-time](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/1870-minimum-speed-to-arrive-on-time) |
+| [1937-maximum-number-of-points-with-cost](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/1937-maximum-number-of-points-with-cost) |
 | [2039-the-time-when-the-network-becomes-idle](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/2039-the-time-when-the-network-becomes-idle) |
 | [2040-kth-smallest-product-of-two-sorted-arrays](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/2040-kth-smallest-product-of-two-sorted-arrays) |
 | [2064-minimized-maximum-of-products-distributed-to-any-store](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/2064-minimized-maximum-of-products-distributed-to-any-store) |
@@ -264,6 +265,7 @@ Feel free to leave a ⭐ if you find the repository helpful or would like to fol
 | [1143-longest-common-subsequence](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/1143-longest-common-subsequence) |
 | [1289-minimum-falling-path-sum-ii](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/1289-minimum-falling-path-sum-ii) |
 | [1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance) |
+| [1937-maximum-number-of-points-with-cost](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/1937-maximum-number-of-points-with-cost) |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/1976-number-of-ways-to-arrive-at-destination) |
 | [2127-maximum-employees-to-be-invited-to-a-meeting](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/2127-maximum-employees-to-be-invited-to-a-meeting) |
 | [3693-climbing-stairs-ii](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/3693-climbing-stairs-ii) |
@@ -402,6 +404,7 @@ Feel free to leave a ⭐ if you find the repository helpful or would like to fol
 | [1559-detect-cycles-in-2d-grid](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/1559-detect-cycles-in-2d-grid) |
 | [1568-minimum-number-of-days-to-disconnect-island](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/1568-minimum-number-of-days-to-disconnect-island) |
 | [1631-path-with-minimum-effort](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/1631-path-with-minimum-effort) |
+| [1937-maximum-number-of-points-with-cost](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/1937-maximum-number-of-points-with-cost) |
 | [2643-row-with-maximum-ones](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/2643-row-with-maximum-ones) |
 ## Dijkstra's Algorithm
 |  |
