@@ -99,6 +99,7 @@ Feel free to leave a ⭐ if you find the repository helpful or would like to fol
 | [0231-power-of-two](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0231-power-of-two) |
 | [0326-power-of-three](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0342-power-of-four) |
+| [0672-bulb-switcher-ii](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0672-bulb-switcher-ii) |
 | [0892-surface-area-of-3d-shapes](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0892-surface-area-of-3d-shapes) |
 | [1927-sum-game](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/1927-sum-game) |
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
@@ -294,6 +295,7 @@ Feel free to leave a ⭐ if you find the repository helpful or would like to fol
 | [0337-house-robber-iii](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0337-house-robber-iii) |
 | [0508-most-frequent-subtree-sum](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0508-most-frequent-subtree-sum) |
 | [0547-number-of-provinces](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0547-number-of-provinces) |
+| [0672-bulb-switcher-ii](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0672-bulb-switcher-ii) |
 | [0684-redundant-connection](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0684-redundant-connection) |
 | [0695-max-area-of-island](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0695-max-area-of-island) |
 | [0721-accounts-merge](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0721-accounts-merge) |
@@ -330,6 +332,7 @@ Feel free to leave a ⭐ if you find the repository helpful or would like to fol
 | [0310-minimum-height-trees](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0310-minimum-height-trees) |
 | [0542-01-matrix](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0542-01-matrix) |
 | [0547-number-of-provinces](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0547-number-of-provinces) |
+| [0672-bulb-switcher-ii](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0672-bulb-switcher-ii) |
 | [0684-redundant-connection](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0684-redundant-connection) |
 | [0695-max-area-of-island](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0695-max-area-of-island) |
 | [0721-accounts-merge](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0721-accounts-merge) |
@@ -589,6 +592,7 @@ Feel free to leave a ⭐ if you find the repository helpful or would like to fol
 | ------- |
 | [0231-power-of-two](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0231-power-of-two) |
 | [0342-power-of-four](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0342-power-of-four) |
+| [0672-bulb-switcher-ii](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0672-bulb-switcher-ii) |
 ## Simulation
 |  |
 | ------- |
