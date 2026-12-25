@@ -177,6 +177,7 @@ Feel free to leave a ⭐ if you find the repository helpful or would like to fol
 | [1091-shortest-path-in-binary-matrix](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1210-minimum-moves-to-reach-target-with-rotations](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/1210-minimum-moves-to-reach-target-with-rotations) |
 | [1254-number-of-closed-islands](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/1254-number-of-closed-islands) |
+| [1284-minimum-number-of-flips-to-convert-binary-matrix-to-zero-matrix](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/1284-minimum-number-of-flips-to-convert-binary-matrix-to-zero-matrix) |
 | [1289-minimum-falling-path-sum-ii](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/1289-minimum-falling-path-sum-ii) |
 | [1293-shortest-path-in-a-grid-with-obstacles-elimination](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/1293-shortest-path-in-a-grid-with-obstacles-elimination) |
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
@@ -349,6 +350,7 @@ Feel free to leave a ⭐ if you find the repository helpful or would like to fol
 | [1129-shortest-path-with-alternating-colors](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/1129-shortest-path-with-alternating-colors) |
 | [1210-minimum-moves-to-reach-target-with-rotations](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/1210-minimum-moves-to-reach-target-with-rotations) |
 | [1254-number-of-closed-islands](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/1254-number-of-closed-islands) |
+| [1284-minimum-number-of-flips-to-convert-binary-matrix-to-zero-matrix](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/1284-minimum-number-of-flips-to-convert-binary-matrix-to-zero-matrix) |
 | [1293-shortest-path-in-a-grid-with-obstacles-elimination](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/1293-shortest-path-in-a-grid-with-obstacles-elimination) |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/1319-number-of-operations-to-make-network-connected) |
 | [1462-course-schedule-iv](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/1462-course-schedule-iv) |
@@ -410,6 +412,7 @@ Feel free to leave a ⭐ if you find the repository helpful or would like to fol
 | [1091-shortest-path-in-binary-matrix](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1210-minimum-moves-to-reach-target-with-rotations](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/1210-minimum-moves-to-reach-target-with-rotations) |
 | [1254-number-of-closed-islands](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/1254-number-of-closed-islands) |
+| [1284-minimum-number-of-flips-to-convert-binary-matrix-to-zero-matrix](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/1284-minimum-number-of-flips-to-convert-binary-matrix-to-zero-matrix) |
 | [1289-minimum-falling-path-sum-ii](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/1289-minimum-falling-path-sum-ii) |
 | [1293-shortest-path-in-a-grid-with-obstacles-elimination](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/1293-shortest-path-in-a-grid-with-obstacles-elimination) |
 | [1559-detect-cycles-in-2d-grid](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/1559-detect-cycles-in-2d-grid) |
@@ -486,6 +489,7 @@ Feel free to leave a ⭐ if you find the repository helpful or would like to fol
 | [0721-accounts-merge](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0721-accounts-merge) |
 | [0815-bus-routes](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0815-bus-routes) |
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0947-most-stones-removed-with-same-row-or-column) |
+| [1284-minimum-number-of-flips-to-convert-binary-matrix-to-zero-matrix](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/1284-minimum-number-of-flips-to-convert-binary-matrix-to-zero-matrix) |
 | [1488-avoid-flood-in-the-city](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/1488-avoid-flood-in-the-city) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 | [1654-minimum-jumps-to-reach-home](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/1654-minimum-jumps-to-reach-home) |
@@ -593,6 +597,7 @@ Feel free to leave a ⭐ if you find the repository helpful or would like to fol
 | [0231-power-of-two](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0231-power-of-two) |
 | [0342-power-of-four](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0342-power-of-four) |
 | [0672-bulb-switcher-ii](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0672-bulb-switcher-ii) |
+| [1284-minimum-number-of-flips-to-convert-binary-matrix-to-zero-matrix](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/1284-minimum-number-of-flips-to-convert-binary-matrix-to-zero-matrix) |
 ## Simulation
 |  |
 | ------- |
