@@ -205,6 +205,7 @@ Feel free to leave a ⭐ if you find the repository helpful or would like to fol
 | [2976-minimum-cost-to-convert-string-i](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/2976-minimum-cost-to-convert-string-i) |
 | [3424-minimum-cost-to-make-arrays-identical](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/3424-minimum-cost-to-make-arrays-identical) |
 | [3693-climbing-stairs-ii](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/3693-climbing-stairs-ii) |
+| [3842-toggle-light-bulbs](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/3842-toggle-light-bulbs) |
 | [3861-minimum-capacity-box](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/3861-minimum-capacity-box) |
 ## String
 |  |
@@ -447,6 +448,7 @@ Feel free to leave a ⭐ if you find the repository helpful or would like to fol
 | [2465-number-of-distinct-averages](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/2465-number-of-distinct-averages) |
 | [2517-maximum-tastiness-of-candy-basket](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/2517-maximum-tastiness-of-candy-basket) |
 | [3424-minimum-cost-to-make-arrays-identical](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/3424-minimum-cost-to-make-arrays-identical) |
+| [3842-toggle-light-bulbs](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/3842-toggle-light-bulbs) |
 ## Stack
 |  |
 | ------- |
@@ -495,6 +497,7 @@ Feel free to leave a ⭐ if you find the repository helpful or would like to fol
 | [1654-minimum-jumps-to-reach-home](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/1654-minimum-jumps-to-reach-home) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [2465-number-of-distinct-averages](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/2465-number-of-distinct-averages) |
+| [3842-toggle-light-bulbs](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/3842-toggle-light-bulbs) |
 ## DP on Trees
 |  |
 | ------- |
@@ -602,6 +605,7 @@ Feel free to leave a ⭐ if you find the repository helpful or would like to fol
 |  |
 | ------- |
 | [2390-removing-stars-from-a-string](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/2390-removing-stars-from-a-string) |
+| [3842-toggle-light-bulbs](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/3842-toggle-light-bulbs) |
 ## Quickselect
 |  |
 | ------- |
