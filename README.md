@@ -200,6 +200,7 @@ Feel free to leave a ⭐ if you find the repository helpful or would like to fol
 | [2465-number-of-distinct-averages](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/2465-number-of-distinct-averages) |
 | [2498-frog-jump-ii](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/2498-frog-jump-ii) |
 | [2517-maximum-tastiness-of-candy-basket](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/2517-maximum-tastiness-of-candy-basket) |
+| [2567-minimum-score-by-changing-two-elements](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2643-row-with-maximum-ones](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/2643-row-with-maximum-ones) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2976-minimum-cost-to-convert-string-i](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/2976-minimum-cost-to-convert-string-i) |
@@ -245,6 +246,7 @@ Feel free to leave a ⭐ if you find the repository helpful or would like to fol
 | [2333-minimum-sum-of-squared-difference](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2498-frog-jump-ii](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/2498-frog-jump-ii) |
 | [2517-maximum-tastiness-of-candy-basket](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/2517-maximum-tastiness-of-candy-basket) |
+| [2567-minimum-score-by-changing-two-elements](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3424-minimum-cost-to-make-arrays-identical](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/3424-minimum-cost-to-make-arrays-identical) |
 ## Game Theory
 |  |
@@ -447,6 +449,7 @@ Feel free to leave a ⭐ if you find the repository helpful or would like to fol
 | [2333-minimum-sum-of-squared-difference](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2465-number-of-distinct-averages](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/2465-number-of-distinct-averages) |
 | [2517-maximum-tastiness-of-candy-basket](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/2517-maximum-tastiness-of-candy-basket) |
+| [2567-minimum-score-by-changing-two-elements](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3424-minimum-cost-to-make-arrays-identical](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/3424-minimum-cost-to-make-arrays-identical) |
 | [3842-toggle-light-bulbs](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/3842-toggle-light-bulbs) |
 ## Stack
