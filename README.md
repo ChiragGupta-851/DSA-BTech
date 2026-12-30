@@ -216,6 +216,7 @@ Feel free to leave a ⭐ if you find the repository helpful or would like to fol
 | [0091-decode-ways](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0091-decode-ways) |
 | [0126-word-ladder-ii](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0126-word-ladder-ii) |
 | [0127-word-ladder](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0127-word-ladder) |
+| [0387-first-unique-character-in-a-string](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0387-first-unique-character-in-a-string) |
 | [0516-longest-palindromic-subsequence](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0516-longest-palindromic-subsequence) |
 | [0583-delete-operation-for-two-strings](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0583-delete-operation-for-two-strings) |
 | [0721-accounts-merge](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0721-accounts-merge) |
@@ -490,6 +491,7 @@ Feel free to leave a ⭐ if you find the repository helpful or would like to fol
 | [0041-first-missing-positive](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0041-first-missing-positive) |
 | [0126-word-ladder-ii](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0126-word-ladder-ii) |
 | [0127-word-ladder](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0127-word-ladder) |
+| [0387-first-unique-character-in-a-string](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0387-first-unique-character-in-a-string) |
 | [0508-most-frequent-subtree-sum](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0508-most-frequent-subtree-sum) |
 | [0721-accounts-merge](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0721-accounts-merge) |
 | [0815-bus-routes](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0815-bus-routes) |
@@ -702,4 +704,12 @@ Feel free to leave a ⭐ if you find the repository helpful or would like to fol
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0062-unique-paths) |
+## Queue
+|  |
+| ------- |
+| [0387-first-unique-character-in-a-string](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0387-first-unique-character-in-a-string) |
+## Counting
+|  |
+| ------- |
+| [0387-first-unique-character-in-a-string](https://github.com/ChiragGupta-851/DSA-BTech/tree/master/0387-first-unique-character-in-a-string) |
 <!---LeetCode Topics End-->
